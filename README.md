@@ -62,6 +62,10 @@ Populasi awal → Hitung fitness → Seleksi roulette → Crossover → Mutasi �
 | PANRA | Rusak | GAMMARA | Ganteng/Cantik |
 | TANRA | Tanda | LUSSA | Kusut |
 
+## Lihat juga
+
+Kosakata di repo ini menjadi entri awal [Kamus Konjo Bersuara](https://github.com/Emil-02/kamus-konjo), kamus web Konjo–Indonesia dengan pencarian dua arah dan pelafalan penutur.
+
 ## Lisensi
 
 Dirilis di bawah lisensi MIT. Lihat [LICENSE](LICENSE).
